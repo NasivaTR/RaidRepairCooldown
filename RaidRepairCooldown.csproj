@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>RaidRepairCooldown</AssemblyName>
+    <RootNamespace>RaidRepairCooldown</RootNamespace>
+    <Version>1.0.1</Version>
+    <Authors>Nasiva</Authors>
+    <Description>Lightweight RocketMod plugin for Unturned that prevents repairing (and optionally salvaging) recently damaged structures, barricades, and vehicles during a raid.</Description>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="RestoreMonarchy.RocketRedist" Version="3.26.3.16" ExcludeAssets="runtime" />
+    <PackageReference Include="RestoreMonarchy.UnturnedRedist" Version="3.26.3.16" ExcludeAssets="runtime" />
+  </ItemGroup>
+
+</Project>
