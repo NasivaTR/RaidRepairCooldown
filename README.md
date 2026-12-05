@@ -1,25 +1,25 @@
-# 🔧 RaidRepairCooldown
+# RaidRepairCooldown
 
 **Stop instant repairs during raids: damaged structures, barricades and vehicles stay locked for a while.**
 
 ![RocketMod](https://img.shields.io/badge/RocketMod-LDM-2563eb?style=for-the-badge) [![Release](https://img.shields.io/github/v/release/NasivaTR/RaidRepairCooldown?style=for-the-badge&color=16a34a)](https://github.com/NasivaTR/RaidRepairCooldown/releases/latest) [![License](https://img.shields.io/badge/License-MIT-64748b?style=for-the-badge)](https://github.com/NasivaTR/RaidRepairCooldown/blob/main/LICENSE)
 
-[**⬇️ Download**](https://github.com/NasivaTR/RaidRepairCooldown/releases/latest) · [OpenMod version](https://github.com/NasivaTR/RaidRepairCooldown.OpenMod)
+[**Download**](https://github.com/NasivaTR/RaidRepairCooldown/releases/latest) · [OpenMod version](https://github.com/NasivaTR/RaidRepairCooldown.OpenMod)
 
-## ✨ Features
+## Features
 
 - Separate cooldowns for structures, barricades and vehicles.
 - Optionally blocks salvaging during the cooldown.
 - Ignores owner, group, zombie and environmental damage by default.
 - `/repaircd` shows the time left on whatever you look at.
 
-## ⚡ Setup
+## Setup
 
 1. Download the zip from [Releases](https://github.com/NasivaTR/RaidRepairCooldown/releases/latest).
 2. Copy `RaidRepairCooldown.dll` to `U3DS/Servers/<Server>/Rocket/Plugins/`.
 3. Restart the server, edit the files in `Plugins/RaidRepairCooldown/`, then run `/rocket reload RaidRepairCooldown`.
 
-## 🎮 Commands
+## Commands
 
 | Command | Permission | What it does |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ Permission example:
 <Permission Cooldown="0">repaircooldown.check</Permission>
 ```
 
-## ⚙️ Configuration
+## Configuration
 
 `RaidRepairCooldown.configuration.xml`
 
@@ -61,7 +61,7 @@ Permission example:
 </RaidRepairCooldownConfiguration>
 ```
 
-## 💬 Translations
+## Translations
 
 `RaidRepairCooldown.en.translation.xml`
 
@@ -80,11 +80,11 @@ Permission example:
 </Translations>
 ```
 
-## 📌 Good to Know
+## Good to Know
 
 - A hit cancelled by another plugin *after* this one has seen it may still start a cooldown.
 
-## 🤝 Support & Contact
+## Support & Contact
 
 Discord: `nasiva` · [Report an issue](https://github.com/NasivaTR/RaidRepairCooldown/issues)
 
